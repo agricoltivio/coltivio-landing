@@ -23,6 +23,46 @@ export interface Release {
 export const RELEASES: Release[] = [
   // pnpm release inserts new entries below this line
   {
+    version: '1.0.13',
+    releasedAt: '2026-12-02',
+    platforms: ['ios', 'android'],
+    minSupportedVersion: null,
+    notes: {
+      de: [
+        'Tagebuch: Hof-, Schlag- und Tierjournal an einem Ort, mit PDF-Export.',
+        'Niederschlag: von Hand erfassen oder automatisch von MeteoSchweiz übernehmen.',
+        'Externe Tiere: Tiere von anderen Betrieben als Mutter oder Vater, sichtbar im Stammbaum.',
+        'Fruchtfolgeplanung: Fruchtfolgen auf einem eigenen Bildschirm bearbeiten.',
+        'Einheitlichere Datumsauswahl.',
+        'Weitere Verbesserungen und Fehlerbehebungen.',
+      ],
+      fr: [
+        "Journal : journaux de l'exploitation, des parcelles et des animaux réunis, avec export PDF.",
+        'Précipitations : saisie manuelle ou reprise automatique de MétéoSuisse.',
+        "Animaux externes : animaux d'autres exploitations comme mère ou père, visibles dans l'arbre généalogique.",
+        "Planification des rotations : modifier les rotations sur un écran dédié.",
+        'Sélection de dates plus homogène.',
+        'Autres améliorations et corrections.',
+      ],
+      it: [
+        "Diario: diari dell'azienda, delle particelle e degli animali in un unico posto, con esportazione PDF.",
+        'Precipitazioni: inserirle a mano o riprenderle automaticamente da MeteoSvizzera.',
+        "Animali esterni: animali di altre aziende come madre o padre, visibili nell'albero genealogico.",
+        'Pianificazione delle rotazioni: modificare le rotazioni in una schermata dedicata.',
+        'Selezione delle date più uniforme.',
+        'Altri miglioramenti e correzioni.',
+      ],
+      en: [
+        'Diary: farm, plot and animal journals in one place, with PDF export.',
+        'Precipitation: enter by hand or import automatically from MeteoSwiss.',
+        'External animals: animals from other farms as mother or father, shown in the family tree.',
+        'Crop rotation planning: edit rotations on their own screen.',
+        'More consistent date pickers.',
+        'Further improvements and fixes.',
+      ],
+    },
+  },
+  {
     version: '1.0.12',
     releasedAt: '2026-11-26',
     platforms: ['ios', 'android'],
