@@ -23,6 +23,38 @@ export interface Release {
 export const RELEASES: Release[] = [
   // pnpm release inserts new entries below this line
   {
+    version: '1.0.14',
+    releasedAt: '2026-12-14',
+    platforms: ['ios', 'android'],
+    minSupportedVersion: null,
+    notes: {
+      de: [
+        'Gülle: Ausbringmethode wählbar.',
+        'Kulturen: Nutzungscode pro Kultur, die Nutzung der Schläge ergibt sich aus der aktiven Fruchtfolge.',
+        'Visuelle Verbesserungen im Tagebuch und im Wiki.',
+        'Weitere Verbesserungen und Fehlerbehebungen.',
+      ],
+      fr: [
+        "Lisier : méthode d'épandage au choix.",
+        "Cultures : code d'utilisation par culture, l'utilisation des parcelles découle de la rotation active.",
+        'Améliorations visuelles dans le journal et le wiki.',
+        'Autres améliorations et corrections.',
+      ],
+      it: [
+        'Liquame: metodo di spandimento a scelta.',
+        "Colture: codice d'utilizzo per coltura, l'utilizzo delle particelle deriva dalla rotazione attiva.",
+        'Miglioramenti visivi nel diario e nel wiki.',
+        'Altri miglioramenti e correzioni.',
+      ],
+      en: [
+        'Slurry: choose the application method.',
+        'Crops: usage code per crop, plot usage follows the active crop rotation.',
+        'Visual improvements in the journal and wiki.',
+        'Other improvements and bug fixes.',
+      ],
+    },
+  },
+  {
     version: '1.0.13',
     releasedAt: '2026-12-02',
     platforms: ['ios', 'android'],
