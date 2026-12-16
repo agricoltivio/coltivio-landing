@@ -3,6 +3,7 @@ import articleDe from '@/assets/press/bioaktuell-2026-08-de.pdf?url'
 import articleFr from '@/assets/press/bioaktuell-2026-08-fr.pdf?url'
 import articleIt from '@/assets/press/bioaktuell-2026-08-it.pdf?url'
 import buendnerBauer from '@/assets/press/buendnerbauer-2026-46-de.pdf?url'
+import agricoltoreTicinese from '@/assets/press/agricoltoreticinese-2026-12-04-it.pdf?url'
 
 // The Bioaktuell article (8/2026), one PDF per magazine edition. English has no
 // edition of its own and gets the German one.
@@ -40,6 +41,29 @@ export const BUENDNER_BAUER_ARTICLE: PressCoverage = {
 
 // Every article about Coltivio, newest first. Listed on /press.
 export const PRESS_COVERAGE: PressCoverage[] = [
+  // Report by Andrés Bignasca, Italian only, every locale gets the same PDF.
+  {
+    outlet: {
+      de: 'L’Agricoltore Ticinese',
+      fr: 'L’Agricoltore Ticinese',
+      it: 'L’Agricoltore Ticinese',
+      en: 'L’Agricoltore Ticinese',
+    },
+    issue: { de: '4.12.2026', fr: '4.12.2026', it: '4.12.2026', en: '4.12.2026' },
+    title: {
+      de: 'Un’App indipendente per anticipare il Feierabend',
+      fr: 'Un’App indipendente per anticipare il Feierabend',
+      it: 'Un’App indipendente per anticipare il Feierabend',
+      en: 'Un’App indipendente per anticipare il Feierabend',
+    },
+    url: {
+      de: agricoltoreTicinese,
+      fr: agricoltoreTicinese,
+      it: agricoltoreTicinese,
+      en: agricoltoreTicinese,
+    },
+    format: 'pdf',
+  },
   BUENDNER_BAUER_ARTICLE,
   // Interview with Curdin by Tina Furger, Italian only, every locale links it.
   {
