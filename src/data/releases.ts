@@ -23,6 +23,38 @@ export interface Release {
 export const RELEASES: Release[] = [
   // pnpm release inserts new entries below this line
   {
+    version: '1.0.15',
+    releasedAt: '2026-12-15',
+    platforms: ['ios', 'android'],
+    minSupportedVersion: null,
+    notes: {
+      de: [
+        'Wiki: Fotos und PDFs an Beiträge anhängen, Bilder lassen sich vergrössern.',
+        'Wiki-Editor: Fehlende Werkzeugleiste auf Android behoben.',
+        'Bodenbearbeitung und Parasitenkontrollen: einheitliche Übersichtsseite.',
+        'Weitere Verbesserungen und Fehlerbehebungen.',
+      ],
+      fr: [
+        "Wiki : joindre des photos et des PDF aux articles, les images peuvent être agrandies.",
+        "Éditeur du wiki : barre d'outils manquante sur Android corrigée.",
+        "Travail du sol et contrôles parasitaires : page de vue d'ensemble unifiée.",
+        'Autres améliorations et corrections.',
+      ],
+      it: [
+        'Wiki: allegare foto e PDF alle voci, le immagini si possono ingrandire.',
+        "Editor del wiki: barra degli strumenti mancante su Android corretta.",
+        'Lavorazioni del suolo e controlli parassitari: pagina di panoramica uniforme.',
+        'Altri miglioramenti e correzioni.',
+      ],
+      en: [
+        'Wiki: attach photos and PDFs to entries, images can be enlarged.',
+        'Wiki editor: fixed the missing toolbar on Android.',
+        'Tillages and parasite checks: consistent overview page.',
+        'Other improvements and bug fixes.',
+      ],
+    },
+  },
+  {
     version: '1.0.14',
     releasedAt: '2026-12-14',
     platforms: ['ios', 'android'],
