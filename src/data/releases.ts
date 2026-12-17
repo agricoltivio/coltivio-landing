@@ -23,6 +23,34 @@ export interface Release {
 export const RELEASES: Release[] = [
   // pnpm release inserts new entries below this line
   {
+    version: '1.0.16',
+    releasedAt: '2026-12-17',
+    platforms: ['ios', 'android'],
+    minSupportedVersion: null,
+    notes: {
+      de: [
+        'Neuer Schlag: Fruchtfolge direkt beim Erfassen anlegen. Bei Parzellen vom Kanton wird die passende Kultur vorgeschlagen.',
+        'Saat: Fruchtfolge nach dem Speichern direkt anpassen.',
+        'Weitere Verbesserungen und Fehlerbehebungen.',
+      ],
+      fr: [
+        'Nouveau champ : créer la rotation des cultures dès la saisie. Pour les parcelles du canton, la culture correspondante est proposée.',
+        "Semis : adapter la rotation des cultures directement après l'enregistrement.",
+        'Autres améliorations et corrections.',
+      ],
+      it: [
+        "Nuovo campo: creare la rotazione colturale già durante l'inserimento. Per le particelle del cantone viene proposta la coltura corrispondente.",
+        'Semina: adattare la rotazione colturale subito dopo il salvataggio.',
+        'Altri miglioramenti e correzioni.',
+      ],
+      en: [
+        'New plot: set up the crop rotation right when adding it. For parcels from the canton, the matching crop is suggested.',
+        'Sowing: adjust the crop rotation right after saving.',
+        'Other improvements and bug fixes.',
+      ],
+    },
+  },
+  {
     version: '1.0.15',
     releasedAt: '2026-12-15',
     platforms: ['ios', 'android'],
