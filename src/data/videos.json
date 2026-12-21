@@ -1,0 +1,902 @@
+{
+  "version": 1,
+  "generated": "2026-12-21",
+  "baseUrl": "https://glwbgunhlsnemrtnuirl.supabase.co/storage/v1/object/public/videos/",
+  "languages": [
+    "de"
+  ],
+  "topics": [
+    {
+      "id": "einstieg",
+      "order": 1,
+      "title": {
+        "de": "Startseite und Einstellungen"
+      },
+      "description": {
+        "de": "So richtest du Coltivio für deinen Alltag ein."
+      }
+    },
+    {
+      "id": "schlaege",
+      "order": 2,
+      "title": {
+        "de": "Schläge und Karte"
+      },
+      "description": {
+        "de": "Deine Flächen auf der Karte und Arbeiten direkt vom Schlag aus."
+      }
+    },
+    {
+      "id": "feldkalender",
+      "order": 3,
+      "title": {
+        "de": "Feldkalender"
+      },
+      "description": {
+        "de": "Feldarbeiten erfassen, korrigieren und für die Kontrolle exportieren."
+      }
+    },
+    {
+      "id": "tiere",
+      "order": 4,
+      "title": {
+        "de": "Tiere"
+      },
+      "description": {
+        "de": "Tiere erfassen, Ohrmarken, Trächtigkeit und dein Bestand in Zahlen."
+      }
+    },
+    {
+      "id": "herden",
+      "order": 5,
+      "title": {
+        "de": "Herden und Auslauf"
+      },
+      "description": {
+        "de": "Herden bilden und den Auslauf einmal festlegen."
+      }
+    },
+    {
+      "id": "behandlungen",
+      "order": 6,
+      "title": {
+        "de": "Medikamente und Behandlungen"
+      },
+      "description": {
+        "de": "Medikamente, Behandlungen, Parasitenkontrolle und der Export für die Kontrolle."
+      }
+    },
+    {
+      "id": "aufgaben",
+      "order": 7,
+      "title": {
+        "de": "Aufgaben"
+      },
+      "description": {
+        "de": "Aufgaben verteilen und Checklisten erzeugen."
+      }
+    },
+    {
+      "id": "tagebuch",
+      "order": 8,
+      "title": {
+        "de": "Tagebuch"
+      },
+      "description": {
+        "de": "Notizen zum Hof und zu Tieren, dazu der Niederschlag."
+      }
+    },
+    {
+      "id": "verein",
+      "order": 9,
+      "title": {
+        "de": "Verein AgriColtivio"
+      },
+      "description": {
+        "de": "Wer hinter Coltivio steht."
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "w13",
+      "code": "W13",
+      "kind": "explainer",
+      "topic": "einstieg",
+      "order": 1,
+      "status": "approved",
+      "duration": 22.8,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Startseite zusammenstellen"
+      },
+      "description": {
+        "de": "Kacheln oder Liste: Zeig zuerst, was du am meisten brauchst."
+      },
+      "files": {
+        "de": {
+          "video": "de/w13.mp4",
+          "poster": "de/w13.jpg",
+          "bytes": 2996087,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w9",
+      "code": "W9",
+      "kind": "explainer",
+      "topic": "einstieg",
+      "order": 2,
+      "status": "approved",
+      "duration": 21.0,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Schnellzugriff"
+      },
+      "description": {
+        "de": "Die vier Aktionen, die du am meisten brauchst, mit einem Tap auf Plus."
+      },
+      "files": {
+        "de": {
+          "video": "de/w9.mp4",
+          "poster": "de/w9.jpg",
+          "bytes": 2798723,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w20",
+      "code": "W20",
+      "kind": "explainer",
+      "topic": "einstieg",
+      "order": 3,
+      "status": "approved",
+      "duration": 25.1,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Drei Sprachen"
+      },
+      "description": {
+        "de": "Coltivio auf Deutsch, Französisch und Italienisch, umstellbar in den Einstellungen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w20.mp4",
+          "poster": "de/w20.jpg",
+          "bytes": 3392506,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w14",
+      "code": "W14",
+      "kind": "explainer",
+      "topic": "schlaege",
+      "order": 1,
+      "status": "approved",
+      "duration": 29.2,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Karte: Farben und Ebenen"
+      },
+      "description": {
+        "de": "Schläge nach Kultur, Nutzung oder Schnittzeit färben, Satellitenbild oder Karte."
+      },
+      "files": {
+        "de": {
+          "video": "de/w14.mp4",
+          "poster": "de/w14.jpg",
+          "bytes": 4556988,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5c",
+      "code": "E5c",
+      "kind": "explainer",
+      "topic": "schlaege",
+      "order": 2,
+      "status": "approved",
+      "duration": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Direkt vom Schlag aus"
+      },
+      "description": {
+        "de": "Auf der Karte den Schlag wählen und die Arbeit gleich dort erfassen."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5c.mp4",
+          "poster": "de/e5c.jpg",
+          "bytes": 5324090,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5a",
+      "code": "E5a",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 1,
+      "status": "approved",
+      "duration": 65.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Feldarbeit erfassen"
+      },
+      "description": {
+        "de": "Eine Düngung Schritt für Schritt erfassen, die anderen Arbeiten gehen gleich."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5a.mp4",
+          "poster": "de/e5a.jpg",
+          "bytes": 9084785,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5b",
+      "code": "E5b",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 2,
+      "status": "approved",
+      "duration": 31.3,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Vorlagen"
+      },
+      "description": {
+        "de": "Wiederkehrende Einstellungen als Vorlage speichern und mit wenigen Taps ausfüllen."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5b.mp4",
+          "poster": "de/e5b.jpg",
+          "bytes": 3403959,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5d",
+      "code": "E5d",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 3,
+      "status": "approved",
+      "duration": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Einträge bearbeiten"
+      },
+      "description": {
+        "de": "Einen Eintrag öffnen und korrigieren, die Summen passen sich an."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5d.mp4",
+          "poster": "de/e5d.jpg",
+          "bytes": 3120681,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5e",
+      "code": "E5e",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 4,
+      "status": "approved",
+      "duration": 27.6,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Betriebsmittel anlegen"
+      },
+      "description": {
+        "de": "Dünger und Pflanzenschutzmittel einmal erfassen, danach nur noch auswählen."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5e.mp4",
+          "poster": "de/e5e.jpg",
+          "bytes": 2471189,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w21",
+      "code": "W21",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 5,
+      "status": "approved",
+      "duration": 16.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Kulturen und Pflanzenfamilien"
+      },
+      "description": {
+        "de": "Kulturen mit Sorte und Familie, Pflanzenfamilien mit Wartezeit für die Fruchtfolge."
+      },
+      "files": {
+        "de": {
+          "video": "de/w21.mp4",
+          "poster": "de/w21.jpg",
+          "bytes": 2044469,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w10",
+      "code": "W10",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 6,
+      "status": "approved",
+      "duration": 17.2,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Fruchtfolge planen"
+      },
+      "description": {
+        "de": "Das nächste Jahr schon jetzt eintragen, Schlag für Schlag über die Jahre."
+      },
+      "files": {
+        "de": {
+          "video": "de/w10.mp4",
+          "poster": "de/w10.jpg",
+          "bytes": 2014655,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w11",
+      "code": "W11",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 7,
+      "status": "approved",
+      "duration": 16.4,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Feldkalender exportieren"
+      },
+      "description": {
+        "de": "Alle Arbeiten eines Zeitraums als Excel für die Kontrolle."
+      },
+      "files": {
+        "de": {
+          "video": "de/w11.mp4",
+          "poster": "de/w11.jpg",
+          "bytes": 1832364,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "e5f",
+      "code": "E5f",
+      "kind": "explainer",
+      "topic": "feldkalender",
+      "order": 8,
+      "status": "approved",
+      "duration": 18.7,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Jahresrückblick"
+      },
+      "description": {
+        "de": "Alle Feldarbeiten eines Jahres auf der Karte abspielen."
+      },
+      "files": {
+        "de": {
+          "video": "de/e5f.mp4",
+          "poster": "de/e5f.jpg",
+          "bytes": 6287716,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "h3",
+      "code": "H3",
+      "kind": "explainer",
+      "topic": "tiere",
+      "order": 1,
+      "status": "approved",
+      "duration": 30.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Gitzi erfassen"
+      },
+      "description": {
+        "de": "Curdin erfasst ein neugeborenes Gitzi direkt im Stall: Ohrmarke, Geburtsdatum, Mutter."
+      },
+      "files": {
+        "de": {
+          "video": "de/h3.mp4",
+          "poster": "de/h3.jpg",
+          "bytes": 8561788,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w12",
+      "code": "W12",
+      "kind": "explainer",
+      "topic": "tiere",
+      "order": 2,
+      "status": "approved",
+      "duration": 23.0,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Ohrmarken-Vorrat"
+      },
+      "description": {
+        "de": "Neue Ohrmarken als ganzen Bereich erfassen: Präfix, erste Nummer, Anzahl."
+      },
+      "files": {
+        "de": {
+          "video": "de/w12.mp4",
+          "poster": "de/w12.jpg",
+          "bytes": 2848872,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w17",
+      "code": "W17",
+      "kind": "explainer",
+      "topic": "tiere",
+      "order": 3,
+      "status": "approved",
+      "duration": 28.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Mehrere Tiere auf einmal bearbeiten"
+      },
+      "description": {
+        "de": "Mehrere Tiere wählen und zum Beispiel die Nutzung für alle setzen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w17.mp4",
+          "poster": "de/w17.jpg",
+          "bytes": 2938131,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "h4",
+      "code": "H4",
+      "kind": "explainer",
+      "topic": "tiere",
+      "order": 4,
+      "status": "approved",
+      "duration": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Trächtigkeit eintragen"
+      },
+      "description": {
+        "de": "Gedeckt eintragen, Coltivio rechnet die erwartete Geburt aus."
+      },
+      "files": {
+        "de": {
+          "video": "de/h4.mp4",
+          "poster": "de/h4.jpg",
+          "bytes": 7886935,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w3",
+      "code": "W3",
+      "kind": "explainer",
+      "topic": "tiere",
+      "order": 5,
+      "status": "approved",
+      "duration": 13.6,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Tierstatistik"
+      },
+      "description": {
+        "de": "Geburten, Tierarten und Altersverteilung deines Bestands auf einen Blick."
+      },
+      "files": {
+        "de": {
+          "video": "de/w3.mp4",
+          "poster": "de/w3.jpg",
+          "bytes": 1566015,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w18",
+      "code": "W18",
+      "kind": "explainer",
+      "topic": "herden",
+      "order": 1,
+      "status": "approved",
+      "duration": 22.5,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Neue Herde bilden"
+      },
+      "description": {
+        "de": "Tiere in einer neuen Herde gruppieren, zum Beispiel die Trockensteher."
+      },
+      "files": {
+        "de": {
+          "video": "de/w18.mp4",
+          "poster": "de/w18.jpg",
+          "bytes": 2290988,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w2",
+      "code": "W2",
+      "kind": "explainer",
+      "topic": "herden",
+      "order": 2,
+      "status": "approved",
+      "duration": 16.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Auslauf pro Herde"
+      },
+      "description": {
+        "de": "Weide im Sommer, Laufhof im Winter: einmal festlegen, jedes Jahr wiederholt."
+      },
+      "files": {
+        "de": {
+          "video": "de/w2.mp4",
+          "poster": "de/w2.jpg",
+          "bytes": 2035707,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w1",
+      "code": "W1",
+      "kind": "explainer",
+      "topic": "herden",
+      "order": 3,
+      "status": "approved",
+      "duration": 17.8,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Auslaufjournal"
+      },
+      "description": {
+        "de": "Wann welche Herde auf der Weide oder im Laufhof war, über das ganze Jahr."
+      },
+      "files": {
+        "de": {
+          "video": "de/w1.mp4",
+          "poster": "de/w1.jpg",
+          "bytes": 1926389,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w4",
+      "code": "W4",
+      "kind": "explainer",
+      "topic": "behandlungen",
+      "order": 1,
+      "status": "approved",
+      "duration": 17.9,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Medikamente"
+      },
+      "description": {
+        "de": "Medikamente mit Dosis pro Tierart und Absetzfristen einmal erfassen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w4.mp4",
+          "poster": "de/w4.jpg",
+          "bytes": 1989967,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "code": "H2",
+      "kind": "explainer",
+      "topic": "behandlungen",
+      "order": 2,
+      "status": "approved",
+      "duration": 35.4,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Behandlung erfassen"
+      },
+      "description": {
+        "de": "Curdin erfasst eine Behandlung im Stall, Coltivio rechnet die Absetzfristen aus."
+      },
+      "files": {
+        "de": {
+          "video": "de/h2.mp4",
+          "poster": "de/h2.jpg",
+          "bytes": 10851263,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w16",
+      "code": "W16",
+      "kind": "explainer",
+      "topic": "behandlungen",
+      "order": 3,
+      "status": "approved",
+      "duration": 29.7,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Parasitenkontrolle mit FAMACHA"
+      },
+      "description": {
+        "de": "Ziegen wählen und pro Tier den FAMACHA-Wert mit einem Tap eintragen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w16.mp4",
+          "poster": "de/w16.jpg",
+          "bytes": 3249425,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w5",
+      "code": "W5",
+      "kind": "explainer",
+      "topic": "behandlungen",
+      "order": 4,
+      "status": "approved",
+      "duration": 15.8,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Tierdaten exportieren"
+      },
+      "description": {
+        "de": "Behandlungsjournal und Auslaufjournal als Excel für die Kontrolle."
+      },
+      "files": {
+        "de": {
+          "video": "de/w5.mp4",
+          "poster": "de/w5.jpg",
+          "bytes": 1574389,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w6",
+      "code": "W6",
+      "kind": "explainer",
+      "topic": "aufgaben",
+      "order": 1,
+      "status": "approved",
+      "duration": 30.1,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Aufgaben"
+      },
+      "description": {
+        "de": "Aufgabe anlegen, zuweisen, wiederholen lassen und mit Checkliste versehen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w6.mp4",
+          "poster": "de/w6.jpg",
+          "bytes": 3469144,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w19",
+      "code": "W19",
+      "kind": "explainer",
+      "topic": "aufgaben",
+      "order": 2,
+      "status": "approved",
+      "duration": 28.1,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Checklisten"
+      },
+      "description": {
+        "de": "Die Checkliste direkt aus deinen Tieren oder Schlägen erzeugen."
+      },
+      "files": {
+        "de": {
+          "video": "de/w19.mp4",
+          "poster": "de/w19.jpg",
+          "bytes": 2991415,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w15",
+      "code": "W15",
+      "kind": "explainer",
+      "topic": "tagebuch",
+      "order": 1,
+      "status": "approved",
+      "duration": 19.6,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Hof-Journal"
+      },
+      "description": {
+        "de": "Festhalten, was auf dem Hof passiert, mit Datum."
+      },
+      "files": {
+        "de": {
+          "video": "de/w15.mp4",
+          "poster": "de/w15.jpg",
+          "bytes": 2078160,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w7",
+      "code": "W7",
+      "kind": "explainer",
+      "topic": "tagebuch",
+      "order": 2,
+      "status": "approved",
+      "duration": 21.5,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Tier-Journal"
+      },
+      "description": {
+        "de": "Beobachtungen zu einem Tier im Tagebuch festhalten."
+      },
+      "files": {
+        "de": {
+          "video": "de/w7.mp4",
+          "poster": "de/w7.jpg",
+          "bytes": 2219351,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "w8",
+      "code": "W8",
+      "kind": "explainer",
+      "topic": "tagebuch",
+      "order": 3,
+      "status": "approved",
+      "duration": 25.6,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Niederschlag"
+      },
+      "description": {
+        "de": "Tägliche Niederschlagswerte automatisch von MeteoSchweiz, auch rückwirkend."
+      },
+      "files": {
+        "de": {
+          "video": "de/w8.mp4",
+          "poster": "de/w8.jpg",
+          "bytes": 2680694,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "h1",
+      "code": "H1",
+      "kind": "explainer",
+      "topic": "verein",
+      "order": 1,
+      "status": "approved",
+      "duration": 37.7,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Curdin stellt sich vor"
+      },
+      "description": {
+        "de": "Curdin, Landwirt im Calancatal, erzählt, warum es Coltivio gibt."
+      },
+      "files": {
+        "de": {
+          "video": "de/h1.mp4",
+          "poster": "de/h1.jpg",
+          "bytes": 16440497,
+          "subtitles": "burned-in"
+        }
+      }
+    },
+    {
+      "id": "v1",
+      "code": "V1",
+      "kind": "explainer",
+      "topic": "verein",
+      "order": 2,
+      "status": "approved",
+      "duration": 16.0,
+      "width": 1080,
+      "height": 1920,
+      "title": {
+        "de": "Curdin: Werde Mitglied"
+      },
+      "description": {
+        "de": "Curdin lädt ein, Mitglied im Verein AgriColtivio zu werden und das Projekt zu unterstützen."
+      },
+      "files": {
+        "de": {
+          "video": "de/v1.mp4",
+          "poster": "de/v1.jpg",
+          "bytes": 5860837,
+          "subtitles": "burned-in"
+        }
+      }
+    }
+  ]
+}

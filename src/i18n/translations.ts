@@ -107,6 +107,7 @@ export interface Translations {
   dataDeletion: { title: string; back: string }
   dataSources: { title: string; back: string }
   releases: { title: string; back: string; intro: string; version: string; releasedOn: string }
+  videos: { title: string; back: string; intro: string; germanOnly: string; topics: string; play: string }
   pressKit: {
     title: string
     back: string
@@ -265,6 +266,7 @@ const translations: Record<Locale, Translations> = {
     dataDeletion: { title: 'Datenlöschung', back: 'Zurück' },
     dataSources: { title: 'Datenquellen', back: 'Zurück' },
     releases: { title: 'Was ist neu', back: 'Zurück', intro: 'Alle Versionen der Coltivio-App und was sich geändert hat.', version: 'Version {version}', releasedOn: 'Veröffentlicht am {date}' },
+    videos: { title: 'Erklärvideos', back: 'Zurück', intro: 'Kurze Videos zu den Funktionen von Coltivio, nach Thema geordnet. Jedes zeigt einen Ablauf direkt in der App.', germanOnly: '', topics: 'Themen', play: 'Video abspielen: {title}' },
     pressKit: {
       title: 'Presse und Marke',
       back: 'Zurück',
@@ -454,6 +456,7 @@ const translations: Record<Locale, Translations> = {
     dataDeletion: { title: 'Suppression des données', back: 'Retour' },
     dataSources: { title: 'Sources des données', back: 'Retour' },
     releases: { title: 'Nouveautés', back: 'Retour', intro: "Toutes les versions de l'application Coltivio et ce qui a changé.", version: 'Version {version}', releasedOn: 'Publiée le {date}' },
+    videos: { title: 'Vidéos explicatives', back: 'Retour', intro: "De courtes vidéos sur les fonctions de Coltivio, classées par thème. Chacune montre une étape directement dans l'application.", germanOnly: "Pour l'instant, les vidéos existent seulement en allemand, avec sous-titres allemands.", topics: 'Thèmes', play: 'Lire la vidéo : {title}' },
     pressKit: {
       title: 'Presse et marque',
       back: 'Retour',
@@ -643,6 +646,7 @@ const translations: Record<Locale, Translations> = {
     dataDeletion: { title: 'Cancellazione dei dati', back: 'Indietro' },
     dataSources: { title: 'Fonti dei dati', back: 'Indietro' },
     releases: { title: 'Novità', back: 'Indietro', intro: "Tutte le versioni dell'app Coltivio e cosa è cambiato.", version: 'Versione {version}', releasedOn: 'Pubblicata il {date}' },
+    videos: { title: 'Video esplicativi', back: 'Indietro', intro: "Brevi video sulle funzioni di Coltivio, ordinati per tema. Ognuno mostra un passaggio direttamente nell'app.", germanOnly: 'Per ora i video esistono solo in tedesco, con sottotitoli in tedesco.', topics: 'Temi', play: 'Riproduci il video: {title}' },
     pressKit: {
       title: 'Stampa e marchio',
       back: 'Indietro',
@@ -832,6 +836,7 @@ const translations: Record<Locale, Translations> = {
     dataDeletion: { title: 'Data Deletion', back: 'Back' },
     dataSources: { title: 'Data Sources', back: 'Back' },
     releases: { title: "What's new", back: 'Back', intro: 'Every version of the Coltivio app and what changed.', version: 'Version {version}', releasedOn: 'Released on {date}' },
+    videos: { title: 'Explainer videos', back: 'Back', intro: 'Short videos on the features of Coltivio, sorted by topic. Each one shows a task right in the app.', germanOnly: 'For now the videos are in German only, with German subtitles.', topics: 'Topics', play: 'Play video: {title}' },
     pressKit: {
       title: 'Press and brand',
       back: 'Back',
