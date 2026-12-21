@@ -43,7 +43,7 @@
         "de": "Tiere"
       },
       "description": {
-        "de": "Tiere erfassen, Ohrmarken, Trächtigkeit und dein Bestand in Zahlen."
+        "de": "Ohrmarken, mehrere Tiere auf einmal bearbeiten und dein Bestand in Zahlen."
       }
     },
     {
@@ -63,7 +63,7 @@
         "de": "Medikamente und Behandlungen"
       },
       "description": {
-        "de": "Medikamente, Behandlungen, Parasitenkontrolle und der Export für die Kontrolle."
+        "de": "Medikamente, Parasitenkontrolle und der Export für die Kontrolle."
       }
     },
     {
@@ -84,16 +84,6 @@
       },
       "description": {
         "de": "Notizen zum Hof und zu Tieren, dazu der Niederschlag."
-      }
-    },
-    {
-      "id": "verein",
-      "order": 9,
-      "title": {
-        "de": "Verein AgriColtivio"
-      },
-      "description": {
-        "de": "Wer hinter Coltivio steht."
       }
     }
   ],
@@ -424,36 +414,11 @@
       }
     },
     {
-      "id": "h3",
-      "code": "H3",
-      "kind": "explainer",
-      "topic": "tiere",
-      "order": 1,
-      "status": "approved",
-      "duration": 30.9,
-      "width": 1080,
-      "height": 1920,
-      "title": {
-        "de": "Gitzi erfassen"
-      },
-      "description": {
-        "de": "Curdin erfasst ein neugeborenes Gitzi direkt im Stall: Ohrmarke, Geburtsdatum, Mutter."
-      },
-      "files": {
-        "de": {
-          "video": "de/h3.mp4",
-          "poster": "de/h3.jpg",
-          "bytes": 8561788,
-          "subtitles": "burned-in"
-        }
-      }
-    },
-    {
       "id": "w12",
       "code": "W12",
       "kind": "explainer",
       "topic": "tiere",
-      "order": 2,
+      "order": 1,
       "status": "approved",
       "duration": 23.0,
       "width": 1080,
@@ -478,7 +443,7 @@
       "code": "W17",
       "kind": "explainer",
       "topic": "tiere",
-      "order": 3,
+      "order": 2,
       "status": "approved",
       "duration": 28.9,
       "width": 1080,
@@ -499,36 +464,11 @@
       }
     },
     {
-      "id": "h4",
-      "code": "H4",
-      "kind": "explainer",
-      "topic": "tiere",
-      "order": 4,
-      "status": "approved",
-      "duration": 31.6,
-      "width": 1080,
-      "height": 1920,
-      "title": {
-        "de": "Trächtigkeit eintragen"
-      },
-      "description": {
-        "de": "Gedeckt eintragen, Coltivio rechnet die erwartete Geburt aus."
-      },
-      "files": {
-        "de": {
-          "video": "de/h4.mp4",
-          "poster": "de/h4.jpg",
-          "bytes": 7886935,
-          "subtitles": "burned-in"
-        }
-      }
-    },
-    {
       "id": "w3",
       "code": "W3",
       "kind": "explainer",
       "topic": "tiere",
-      "order": 5,
+      "order": 3,
       "status": "approved",
       "duration": 13.6,
       "width": 1080,
@@ -649,36 +589,11 @@
       }
     },
     {
-      "id": "h2",
-      "code": "H2",
-      "kind": "explainer",
-      "topic": "behandlungen",
-      "order": 2,
-      "status": "approved",
-      "duration": 35.4,
-      "width": 1080,
-      "height": 1920,
-      "title": {
-        "de": "Behandlung erfassen"
-      },
-      "description": {
-        "de": "Curdin erfasst eine Behandlung im Stall, Coltivio rechnet die Absetzfristen aus."
-      },
-      "files": {
-        "de": {
-          "video": "de/h2.mp4",
-          "poster": "de/h2.jpg",
-          "bytes": 10851263,
-          "subtitles": "burned-in"
-        }
-      }
-    },
-    {
       "id": "w16",
       "code": "W16",
       "kind": "explainer",
       "topic": "behandlungen",
-      "order": 3,
+      "order": 2,
       "status": "approved",
       "duration": 29.7,
       "width": 1080,
@@ -703,7 +618,7 @@
       "code": "W5",
       "kind": "explainer",
       "topic": "behandlungen",
-      "order": 4,
+      "order": 3,
       "status": "approved",
       "duration": 15.8,
       "width": 1080,
@@ -844,56 +759,6 @@
           "video": "de/w8.mp4",
           "poster": "de/w8.jpg",
           "bytes": 2680694,
-          "subtitles": "burned-in"
-        }
-      }
-    },
-    {
-      "id": "h1",
-      "code": "H1",
-      "kind": "explainer",
-      "topic": "verein",
-      "order": 1,
-      "status": "approved",
-      "duration": 37.7,
-      "width": 1080,
-      "height": 1920,
-      "title": {
-        "de": "Curdin stellt sich vor"
-      },
-      "description": {
-        "de": "Curdin, Landwirt im Calancatal, erzählt, warum es Coltivio gibt."
-      },
-      "files": {
-        "de": {
-          "video": "de/h1.mp4",
-          "poster": "de/h1.jpg",
-          "bytes": 16440497,
-          "subtitles": "burned-in"
-        }
-      }
-    },
-    {
-      "id": "v1",
-      "code": "V1",
-      "kind": "explainer",
-      "topic": "verein",
-      "order": 2,
-      "status": "approved",
-      "duration": 16.0,
-      "width": 1080,
-      "height": 1920,
-      "title": {
-        "de": "Curdin: Werde Mitglied"
-      },
-      "description": {
-        "de": "Curdin lädt ein, Mitglied im Verein AgriColtivio zu werden und das Projekt zu unterstützen."
-      },
-      "files": {
-        "de": {
-          "video": "de/v1.mp4",
-          "poster": "de/v1.jpg",
-          "bytes": 5860837,
           "subtitles": "burned-in"
         }
       }
