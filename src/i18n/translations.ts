@@ -278,7 +278,7 @@ const translations: Record<Locale, Translations> = {
       aboutLong: 'Curdin ist gelernter Informatiker und Bergbauer im Calancatal, wo er mit seiner Frau Sarah einen Hof führt. Weil keine Software zu ihrem Alltag passte, hat er Coltivio zusammen mit Pascal selbst gebaut. Seit Herbst 2026 steht die App allen Betrieben offen, gratis und ohne Abo, auf dem Handy und im Browser. Die Parzellen kommen automatisch aus den kantonalen Geodaten, Kulturen, Tiere, Auslauf und Aufgaben erfassen die Bäuerinnen und Bauern direkt auf dem Hof. Die Daten gehören den Betrieben, nicht uns. Hinter Coltivio steht der gemeinnützige Verein AgriColtivio in Braggio, ohne Investoren und mit offenem Quellcode. Wer die Arbeit unterstützen möchte, kann Mitglied werden, für die App braucht es das aber nicht.',
       facts: [
         'Seit Herbst 2026 öffentlich, für iPhone, Android und im Browser.',
-        'Stand November 2026 sind über 250 Betriebe registriert.',
+        'Stand Dezember 2026 sind über 480 Betriebe registriert.',
         'Die App ist für alle Betriebe gratis, ohne Abo.',
         'Die Parzellen kommen automatisch aus den kantonalen Geodaten.',
         'Die Daten gehören den Bäuerinnen und Bauern.',
@@ -468,7 +468,7 @@ const translations: Record<Locale, Translations> = {
       aboutLong: "Curdin est informaticien de formation et paysan de montagne dans le val Calanca, où il tient une ferme avec sa femme Sarah. Comme aucun logiciel ne correspondait à leur quotidien, il a construit Coltivio lui-même, avec Pascal. Depuis l'automne 2026, l'application est ouverte à toutes les exploitations, gratuitement et sans abonnement, sur le téléphone comme dans le navigateur. Les parcelles arrivent automatiquement depuis les géodonnées cantonales, et les paysannes et paysans saisissent cultures, animaux, sorties et tâches directement à la ferme. Les données appartiennent aux exploitations, pas à nous. Derrière Coltivio, il y a l'association à but non lucratif AgriColtivio, basée à Braggio, sans investisseurs et avec un code source ouvert. Qui souhaite soutenir ce travail peut devenir membre, mais ce n'est pas nécessaire pour utiliser l'application.",
       facts: [
         "Publique depuis l'automne 2026, sur iPhone, Android et dans le navigateur.",
-        'En novembre 2026, plus de 250 exploitations sont inscrites.',
+        'En décembre 2026, plus de 480 exploitations sont inscrites.',
         "L'application est gratuite pour toutes les exploitations, sans abonnement.",
         'Les parcelles sont reprises automatiquement des géodonnées cantonales.',
         'Les données appartiennent aux paysannes et paysans.',
@@ -658,7 +658,7 @@ const translations: Record<Locale, Translations> = {
       aboutLong: "Curdin è informatico di formazione e contadino di montagna in Val Calanca, dove gestisce un'azienda con sua moglie Sarah. Siccome nessun software si adattava alla loro quotidianità, ha costruito Coltivio da sé, insieme a Pascal. Dall'autunno 2026 l'app è aperta a tutte le aziende, gratis e senza abbonamento, sul telefono e nel browser. Le parcelle arrivano automaticamente dai geodati cantonali, mentre colture, animali, uscite e compiti le contadine e i contadini li registrano direttamente in azienda. I dati appartengono alle aziende, non a noi. Dietro Coltivio c'è l'associazione di pubblica utilità AgriColtivio con sede a Braggio, senza investitori e con il codice sorgente aperto. Chi vuole sostenere il lavoro può diventare socio, ma per usare l'app non serve.",
       facts: [
         "Pubblica dall'autunno 2026, per iPhone, Android e nel browser.",
-        'A novembre 2026 sono registrate oltre 250 aziende.',
+        'A dicembre 2026 sono registrate oltre 480 aziende.',
         "L'app è gratis per tutte le aziende, senza abbonamento.",
         'Le parcelle arrivano automaticamente dai geodati cantonali.',
         'I dati appartengono alle contadine e ai contadini.',
@@ -848,7 +848,7 @@ const translations: Record<Locale, Translations> = {
       aboutLong: 'Curdin is a trained software developer and a mountain farmer in the Calanca valley, where he runs a farm with his wife Sarah. When no software fitted the way they work, he built Coltivio himself, together with Pascal. Since autumn 2026 the app has been open to every farm, free of charge and without a subscription, on the phone and in the browser. Plots come in automatically from the cantonal geodata, and farmers record crops, animals, outdoor access and tasks right on the farm. The data belongs to the farms, not to us. Coltivio is run by the non-profit association AgriColtivio in Braggio, with no investors and with its source code in the open. Anyone who wants to support the work can become a member, but the app does not require it.',
       facts: [
         'Public since autumn 2026, on iPhone, Android and in the browser.',
-        'As of November 2026, more than 250 farms have signed up.',
+        'As of December 2026, more than 480 farms have signed up.',
         'The app is free for every farm, with no subscription.',
         'Plots are imported automatically from the cantonal geodata.',
         'The data belongs to the farmers.',
