@@ -23,6 +23,34 @@ export interface Release {
 export const RELEASES: Release[] = [
   // pnpm release inserts new entries below this line
   {
+    version: '1.0.17',
+    releasedAt: '2026-12-28',
+    platforms: ['ios', 'android'],
+    minSupportedVersion: null,
+    notes: {
+      de: [
+        'Android: Abstürze der Karte behoben.',
+        'Weitere Verbesserungen an der Karte.',
+        'Weitere Verbesserungen und Fehlerbehebungen.',
+      ],
+      fr: [
+        'Android : plantages de la carte corrigés.',
+        'Autres améliorations de la carte.',
+        'Autres améliorations et corrections.',
+      ],
+      it: [
+        'Android: risolti i crash della mappa.',
+        'Altri miglioramenti della mappa.',
+        'Altri miglioramenti e correzioni.',
+      ],
+      en: [
+        'Android: fixed map crashes.',
+        'Other map improvements.',
+        'Other improvements and bug fixes.',
+      ],
+    },
+  },
+  {
     version: '1.0.16',
     releasedAt: '2026-12-17',
     platforms: ['ios', 'android'],
